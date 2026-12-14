@@ -150,5 +150,13 @@
         "java17_2XUrl": "https://downloads.gtnewhorizons.com/ServerPacks/GT_New_Horizons_2.9.2_Server_Java_17-26.zip",
         "java8_checksum": "899a28bec4b5c6b37b831b8f20a046993aff857e1eaa9202be73eabcc4a1570d",
         "java17_2X_checksum": "bbee4620bcbca56902c1b960ff8a6e603a86f2d2801fedc0f9105e7fee8d1cc1"
+    },
+    "2.9.3": {
+        "javaVersion": 26,
+        "releaseDate": "2026/12/13",
+        "java8Url": "https://downloads.gtnewhorizons.com/ServerPacks/GT_New_Horizons_2.9.3_Server_Java_8.zip",
+        "java17_2XUrl": "https://downloads.gtnewhorizons.com/ServerPacks/GT_New_Horizons_2.9.3_Server_Java_17-26.zip",
+        "java8_checksum": "d3b75ede4c267cd22ffa569a21f5cb5f42cdfe26e4350258dc450bf689802661",
+        "java17_2X_checksum": "5761c229eae7280bc870a3fd8b6b7fe49b315f3622923d53670208529519bc96"
     }
 }
